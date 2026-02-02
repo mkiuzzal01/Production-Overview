@@ -1,0 +1,43 @@
+[
+  {
+    "productCycle": [
+      {
+        "item": "CycleTime",
+        "value": 8.57,
+        "unit": "mins"
+      },
+      {
+        "item": "Yield",
+        "percentage": 99.58
+      },
+      {
+        "item": "Throughput",
+        "value": 2176,
+        "unit": "units/hour"
+      }
+    ],
+    "costAnalysis": {
+      "timePeriod": "Last 12 Months",
+      "items": [
+        {
+          "month": "Nov 2022",
+          "productionCost": 20.01,
+          "manufacturingCost": 37.53,
+          "laborCost": 20.01
+        },
+        {
+          "month": "Dec 2022",
+          "productionCost": 89.43,
+          "manufacturingCost": 108.33,
+          "laborCost": 24.79
+        },
+        {
+          "month": "Jan 2023",
+          "productionCost": 109.44,
+          "manufacturingCost": 131.91,
+          "laborCost": 25.68
+        },
+        {
+
+  }
+]
