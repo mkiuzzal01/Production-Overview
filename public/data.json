@@ -38,6 +38,87 @@
           "laborCost": 25.68
         },
         {
+          "month": "Feb 2023",
+          "productionCost": 156.32,
+          "manufacturingCost": 140.64,
+          "laborCost": 25.68
+        },
+        {
+          "month": "Mar 2023",
+          "productionCost": 193.84,
+          "manufacturingCost": 178.55,
+          "laborCost": 26.13
+        },
+        {
+          "month": "Apr 2023",
+          "productionCost": 121.4,
+          "manufacturingCost": 97.91,
+          "laborCost": 26.13
+        },
+        {
+          "month": "May 2023",
+          "productionCost": 140.64,
+          "manufacturingCost": 97.91,
+          "laborCost": 26.13
+        },
+        {
+          "month": "Jun 2023",
+          "productionCost": 147.01,
+          "manufacturingCost": 120.88,
+          "laborCost": 28.26
+        },
+        {
+          "month": "Jul 2023",
+          "productionCost": 165.39,
+          "manufacturingCost": 121.4,
+          "laborCost": 24.79
+        },
+        {
+          "month": "Aug 2023",
+          "productionCost": 144.35,
+          "manufacturingCost": 120.88,
+          "laborCost": 28.26
+        },
+        {
+          "month": "Sep 2023",
+          "productionCost": 110.35,
+          "manufacturingCost": 116.1,
+          "laborCost": 28.26
+        },
+        {
+          "month": "Oct 2023",
+          "productionCost": 110.35,
+          "manufacturingCost": 116.1,
+          "laborCost": 28.26
+        }
+      ]
+    },
+    "quantity": [
+      {
+        "type": "Quantity Produced",
+        "percentageChange": -43.26,
+        "currentMonth": 228855,
+        "lastMonth": 355170
+      },
+      {
+        "type": "Quantity Rework",
+        "percentageChange": -49.72,
+        "currentMonth": 18336,
+        "lastMonth": 30470
+      }
+    ],
 
+    "activities": [
+      { "type": "availability", "value": 55.24 },
+      { "type": "performance", "value": 70.12 },
+      { "type": "quality", "value": 94.46 },
+      { "type": "overallEquipmentEffectiveness", "value": 87.35 }
+    ],
+    "orders": [
+      { "type": "running", "value": 67.5 },
+      { "type": "pending", "value": 47.5 },
+      { "type": "cancel", "value": 30.5 },
+      { "type": "rejected", "value": 10.5 }
+    ]
   }
 ]
