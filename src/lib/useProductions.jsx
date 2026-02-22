@@ -27,8 +27,22 @@ const useProductions = () => {
       setError(error.message);
     } finally {
       setLoading(false);
+    }
+  };
 
-  return { loading, error };
+  useLayoutEffect(() => {
+    getData();
+  }, []);
+
+  return {
+    productCycle,
+    costAnalysis,
+    quantity,
+    metrics,
+    orders,
+    loading,
+    error,
+  };
 };
 
 export default useProductions;
