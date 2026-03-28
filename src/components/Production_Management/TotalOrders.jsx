@@ -80,8 +80,38 @@ const TotalOrders = () => {
     ];
   };
 
-
-  return null;
+  return (
+    <div className="chart w-full h-[300px] py-10 lg:py-0 ">
+      <h1 className="text-center text-white">Total Orders</h1>
+      <ResponsiveContainer>
+        <PieChart>
+          <Pie
+            dataKey="value"
+            startAngle={180}
+            endAngle={0}
+            data={orders}
+            cx={center.cx}
+            cy={center.cy}
+            innerRadius={iR}
+            outerRadius={oR}
+            fill="#8884d8"
+            stroke="none"
+            nameKey="type"
+          >
+            {orders.map((entry, index) => (
+              <Cell
+                key={`cell-${index}`}
+                fill={COLORS[index % COLORS.length]}
+              />
+            ))}
+          </Pie>
+          {needle(value, orders, center.cx, center.cy, iR, oR, "#d0d000")}
+          <Tooltip />
+          <Legend />
+        </PieChart>
+      </ResponsiveContainer>
+    </div>
+  );
 };
 
 export default TotalOrders;
