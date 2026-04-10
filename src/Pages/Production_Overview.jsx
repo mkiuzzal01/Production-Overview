@@ -17,7 +17,24 @@ const Production_Overview = () => {
 
         {/* product cycle analysis component */}
         <div>
-
+          <ProductCycle></ProductCycle>
+        </div>
+        <div className="md:flex justify-between items-center col-span-2">
+          {/* total order related Overview */}
+          <div className="md:w-1/2">
+            <TotalOrders></TotalOrders>
+          </div>
+          <div className="md:w-1/2">
+            {/* for current activities */}
+            <Activities></Activities>
+          </div>
+        </div>
+        {/* for total available quantity */}
+        <div>
+          <Quantity></Quantity>
+        </div>
+      </div>
+      <div></div>
     </div>
   );
 };
