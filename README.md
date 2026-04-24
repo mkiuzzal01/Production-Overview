@@ -10,3 +10,12 @@ The Production Management page provides a comprehensive view of all production-r
 * Interactive Charts: Visualize data trends with charts.
 
 ## Uses Technology :
+
+=> React.js 
+
+=> JavaScript
+
+=> Tailwind.css
+
+=> Rechart
+
