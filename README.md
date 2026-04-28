@@ -19,3 +19,12 @@ The Production Management page provides a comprehensive view of all production-r
 
 => Rechart
 
+## If you run the project on your local machine follow the steps :
+
+=> Clone the project from this repository
+
+=> Open the project on your IDE
+
+=> Write the command in your Terminal " npm install "
+
+=> then run the project using " npm run dev "
